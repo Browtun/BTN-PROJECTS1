@@ -1,0 +1,11 @@
+# 1. ไปที่โฟลเดอร์ OfficeSystem
+cd D:\OOP\OfficeSystem
+
+# 2. คอมไพล์ทุกไฟล์
+javac -d bin src/gui/*.java src/model/*.java
+
+# 3. รันโปรแกรม
+java -cp bin gui.Main
+
+javac -d bin src/gui/*.java src/model/*.java
+java -cp bin gui.MainWindow
