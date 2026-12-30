@@ -1,0 +1,33 @@
+delivery-system/
+├── config/
+│   └── db.php
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   └── navbar.php
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── pages/
+│   ├── customers/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   ├── edit.php
+│   │   └── delete.php
+│   ├── packages/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   ├── edit.php
+│   │   └── delete.php
+│   ├── shipments/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   ├── edit.php
+│   │   └── tracking.php
+│   └── employees/
+│       ├── index.php
+│       ├── add.php
+│       └── edit.php
+├── index.php
+└── README.md

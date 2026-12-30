@@ -1,0 +1,16 @@
+INSERT INTO cars (Car_ID, Model, Year, fuel_type, transmission, engine, Price, Stock, image_url) 
+VALUES 
+(1, 'Civic', 2023, 'Petrol', 'Automatic', '1.5L Turbo', 850000, 10, 'assets/images/cars/civic.jpg'),
+(2, 'City', 2022, 'Hybrid', 'Automatic', '1.0L Turbo', 750000, 5, 'assets/images/cars/city.jpg'),
+(3, 'Accord', 2023, 'Petrol', 'Automatic', '2.0L Hybrid', 1400000, 2, 'assets/images/cars/accord.jpg'),
+(4, 'CR-V', 2023, 'Diesel', 'Automatic', '2.4L', 1200000, 0, 'assets/images/cars/crv.jpg');
+
+ความจุ (ซีซี.) 988	1,498
+เส้นผ่านศูนย์กลางกระบอกสูบ x ช่วงชัก (มิลลิเมตร) 73.0 x 78.7
+อัตราส่วนกำลังอัด	10.0 : 1
+กำลังสูงสุด กิโลวัตต์ (พีเอส) / รอบต่อนาที	90 (122) / 5,500	
+แรงบิดสูงสุด นิวตัน-เมตร (กก.-ม.) / รอบต่อนาที	173 (17.6) / 2,000 - 4,500
+
+เช็คError
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
